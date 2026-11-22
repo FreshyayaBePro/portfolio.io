@@ -114,6 +114,14 @@ window.PORTFOLIO = {
               "url": "https://signai-bhyj.onrender.com"
             },
             {
+              "name": "Jeu de mémoire",
+              "status": "Terminé",
+              "live": false,
+              "text": "Mini-jeu créé pour la journée portes ouvertes de mon institut.",
+              "stack": "HTML · CSS · JavaScript",
+              "url": "https://freshyayabepro.github.io/Jeu-memoire-2.0/"
+            },
+            {
               "name": "Coffre à secrets",
               "status": "En cours",
               "live": true,
@@ -136,14 +144,6 @@ window.PORTFOLIO = {
               "text": "Produits, ventes et inventaire.",
               "stack": "Python",
               "url": ""
-            },
-            {
-              "name": "Jeu de mémoire",
-              "status": "Terminé",
-              "live": false,
-              "text": "Mini-jeu créé pour la journée portes ouvertes de mon institut.",
-              "stack": "HTML · CSS · JavaScript",
-              "url": "https://freshyayabepro.github.io/Jeu-memoire-2.0/"
             }
           ]
         }
