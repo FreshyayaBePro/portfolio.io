@@ -84,18 +84,26 @@ window.PORTFOLIO = {
       ],
       "size": 2.6,
       "ring": false,
-      "moons": 6,
+      "moons": 7,
       "blocks": [
         {
           "type": "projects",
           "items": [
             {
               "name": "LAO",
-              "status": "En cours",
+              "status": "En ligne",
               "live": true,
               "text": "Le « Duolingo africain » : apprendre les langues africaines, guidé par une mascotte caméléon animée.",
               "stack": "Apprentissage des langues · Animation",
-              "url": ""
+              "url": "https://lao.tafarama.com/"
+            },
+            {
+              "name": "Baobab",
+              "status": "En ligne",
+              "live": true,
+              "text": "Ton téléphone aux couleurs de l'Afrique : des fonds d'écran qui racontent nos histoires, un clavier qui écrit nos langues — ɛ ɔ ŋ ẹ en un geste — et des thèmes Kente, Wax et Bogolan. Gratuit, premium payable en Mobile Money.",
+              "stack": "Mobile · Clavier · Mobile Money",
+              "url": "https://baobab-site.onrender.com/"
             },
             {
               "name": "SignAI",
