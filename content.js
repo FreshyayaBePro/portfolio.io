@@ -250,7 +250,7 @@ window.PORTFOLIO = {
         },
         {
           "type": "text",
-          "text": "Athlétisme — sprint. Technologie, innovation, résolution de problèmes."
+          "text": "- Athlétisme\n- Sprint \n- Technologie\n- Innovation\n- Résolution de problèmes\n- Musique"
         }
       ]
     },
