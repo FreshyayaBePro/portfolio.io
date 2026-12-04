@@ -122,12 +122,12 @@ window.PORTFOLIO = {
               "url": "https://freshyayabepro.github.io/Jeu-memoire-2.0/"
             },
             {
-              "name": "Coffre à secrets",
-              "status": "En cours",
+              "name": "Sceau",
+              "status": "Terminé",
               "live": true,
-              "text": "Stockage sécurisé de documents, textes et messages vocaux, protégé par mot de passe et QR code.",
-              "stack": "Laravel · PostgreSQL",
-              "url": ""
+              "text": "Sceau permet d’envoyer des messages et fichiers chiffrés, avec des règles d’ouverture et un coffre personnel.",
+              "stack": " JavaScript, Node.js, Vite, PostgreSQL etc ...",
+              "url": "https://sceau-hj1l.onrender.com/"
             },
             {
               "name": "Mini-banque",
