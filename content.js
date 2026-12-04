@@ -130,6 +130,14 @@ window.PORTFOLIO = {
               "url": "https://sceau-hj1l.onrender.com/"
             },
             {
+              "name": "Esther Délices",
+              "status": "Terminé",
+              "live": true,
+              "text": "Esther Shop est une boutique en ligne pour Esther Délices, à Sokodé, au Togo. Les clients peuvent consulter les produits, commander, payer par Mixx ou Moov Money, puis suivre leur livraison sur une carte ou choisir le retrait en boutique. Un espace de gestion sert à gérer produits, commandes, livreurs, promotions et avis. ",
+              "stack": "Next.js 15, React 19, TypeScript, Tailwind CSS 4,PostgreSQL, Prisma, Zod  etc",
+              "url": "https://esther-delices.onrender.com/"
+            },
+            {
               "name": "Mini-banque",
               "status": "Terminé",
               "live": false,
