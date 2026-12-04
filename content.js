@@ -79,8 +79,8 @@ window.PORTFOLIO = {
       "label": "Projets",
       "heading": "Ce que je construis.",
       "colors": [
-        "#ff5d8f",
-        "#ff9f43"
+        "#66ff8c",
+        "#e3e704"
       ],
       "size": 2.6,
       "ring": false,
